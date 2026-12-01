@@ -214,6 +214,8 @@ Format: `- [ ] {url} | {company} | {title}`
 - [ ] https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7 | n8n | Group Product Manager - AI Experience
 - [ ] https://job-boards.greenhouse.io/isomorphiclabs/jobs/6272449004 | Isomorphic Labs | Senior Product Manager (Core Platforms), London
 
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8420110 | InMobi | Product Manager - Platform Engineering
+
 ## Fresh Scan 2026-04-23
 
 <!-- ── UAE / Dubai ── -->
