@@ -205,16 +205,16 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://careers.hellofresh.com/global/en/job/8411483?gh_jid=8411483 | HelloFresh | Senior Product Manager, Application Platform 
 
-- [ ] https://job-boards.greenhouse.io/intercom/jobs/8416997 | Intercom | Senior Product Manager (Customer Agent Team) Berlin
-- [ ] https://n26.com/en-eu/careers/positions/8416464?gh_jid=8416464 | N26 | Senior Product Manager - Investments
-- [ ] https://jobs.lever.co/pigment/88f179ca-b73b-4143-8d06-ed47300b53d7 | Pigment | Senior Product Manager (DataFetch)
 
 - [ ] https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7 | n8n | Group Product Manager - AI Experience
 - [ ] https://job-boards.greenhouse.io/isomorphiclabs/jobs/6272449004 | Isomorphic Labs | Senior Product Manager (Core Platforms), London
 
 - [ ] https://job-boards.greenhouse.io/inmobi/jobs/8420110 | InMobi | Product Manager - Platform Engineering
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5497327008 | Anthropic | Product Manager, GTM Agents
+- [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8438469 | Smartsheet | Sr. Product Manager I 
+- [ ] https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32 | Spotify | Senior Product Manager - Core Experience, Playback
 
 ## Fresh Scan 2026-04-23
 
