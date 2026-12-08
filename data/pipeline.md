@@ -208,13 +208,15 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8420110 | InMobi | Product Manager - Platform Engineering
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5497327008 | Anthropic | Product Manager, GTM Agents
 - [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8438469 | Smartsheet | Sr. Product Manager I 
 - [ ] https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32 | Spotify | Senior Product Manager - Core Experience, Playback
 
 - [ ] https://jobs.ashbyhq.com/decagon/04ecd31d-338c-443a-8937-4ce371e5fa55 | Decagon | Agent Product Manager
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504571008 | Anthropic | Product Manager, Platform Intelligence
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8441685 | InMobi | Group Product Manager, CTV
 
 ## Fresh Scan 2026-04-23
 
