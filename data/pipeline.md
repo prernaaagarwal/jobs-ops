@@ -209,9 +209,6 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5497327008 | Anthropic | Product Manager, GTM Agents
-- [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8438469 | Smartsheet | Sr. Product Manager I 
-- [ ] https://jobs.lever.co/spotify/2e14b737-4949-464f-85fe-424b15bc9b32 | Spotify | Senior Product Manager - Core Experience, Playback
 
 - [ ] https://jobs.ashbyhq.com/decagon/04ecd31d-338c-443a-8937-4ce371e5fa55 | Decagon | Agent Product Manager
 
@@ -220,6 +217,12 @@ Format: `- [ ] {url} | {company} | {title}`
 
 - [ ] https://job-boards.greenhouse.io/celonis/jobs/8228360003?gh_jid=8228360003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
 - [ ] https://jobs.ashbyhq.com/faculty/ef25bbaf-2765-4185-84fd-c1c638639f3c | Faculty | Senior Product Manager - Defence
+
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410783 | InMobi | Group Product Manager – Ads Intelligence Platform (ML)
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8421333 | InMobi | Group Product Manager, CTV
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410796 | InMobi | Product Manager – Ads Data Platform
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410724 | InMobi | Product Manager- Ad Supply Platform
+- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410755 | InMobi | Senior Product Manager- Ad Experiences Platform
 
 ## Fresh Scan 2026-04-23
 
