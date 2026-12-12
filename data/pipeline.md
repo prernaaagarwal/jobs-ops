@@ -210,7 +210,6 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://jobs.ashbyhq.com/decagon/04ecd31d-338c-443a-8937-4ce371e5fa55 | Decagon | Agent Product Manager
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504571008 | Anthropic | Product Manager, Platform Intelligence
 - [ ] https://job-boards.greenhouse.io/inmobi/jobs/8441685 | InMobi | Group Product Manager, CTV
@@ -223,6 +222,8 @@ Format: `- [ ] {url} | {company} | {title}`
 - [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410796 | InMobi | Product Manager – Ads Data Platform
 - [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410724 | InMobi | Product Manager- Ad Supply Platform
 - [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410755 | InMobi | Senior Product Manager- Ad Experiences Platform
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504455008 | Anthropic | Product Manager, Compute
 
 ## Fresh Scan 2026-04-23
 
