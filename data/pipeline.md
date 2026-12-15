@@ -211,8 +211,6 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504571008 | Anthropic | Product Manager, Platform Intelligence
-- [ ] https://job-boards.greenhouse.io/inmobi/jobs/8441685 | InMobi | Group Product Manager, CTV
 
 - [ ] https://job-boards.greenhouse.io/celonis/jobs/8228360003?gh_jid=8228360003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
 - [ ] https://jobs.ashbyhq.com/faculty/ef25bbaf-2765-4185-84fd-c1c638639f3c | Faculty | Senior Product Manager - Defence
@@ -224,6 +222,8 @@ Format: `- [ ] {url} | {company} | {title}`
 - [ ] https://job-boards.greenhouse.io/inmobi/jobs/8410755 | InMobi | Senior Product Manager- Ad Experiences Platform
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504455008 | Anthropic | Product Manager, Compute
+
+- [ ] https://jobs.ashbyhq.com/legora/2aebff38-729d-496c-a8be-8daf6b642336 | Legora | Senior Product Manager, In-House Product 
 
 ## Fresh Scan 2026-04-23
 
