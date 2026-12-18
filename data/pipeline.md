@@ -222,6 +222,10 @@ Format: `- [ ] {url} | {company} | {title}`
 
 - [ ] https://jobs.ashbyhq.com/decagon/9ed6700c-aab7-4723-8309-cf35cb822aac | Decagon | Product Operations Manager
 
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4530062005 | Glean | AI transformation Lead
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8987324002 | GitLab | Senior Product Manager, Authentication
+- [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8498350 | Smartsheet | Product Manager II, Smart Assist (Remote Eligible) 
+
 ## Fresh Scan 2026-04-23
 
 <!-- ── UAE / Dubai ── -->
