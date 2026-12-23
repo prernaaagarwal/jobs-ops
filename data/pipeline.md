@@ -214,17 +214,21 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504455008 | Anthropic | Product Manager, Compute
 
-- [ ] https://jobs.ashbyhq.com/legora/2aebff38-729d-496c-a8be-8daf6b642336 | Legora | Senior Product Manager, In-House Product 
 
-- [ ] https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01 | Supabase | Product Lead - Analytics & OLAP
 
 - [ ] https://jobs.ashbyhq.com/decagon/9ed6700c-aab7-4723-8309-cf35cb822aac | Decagon | Product Operations Manager
 
 - [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4530062005 | Glean | AI transformation Lead
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8987324002 | GitLab | Senior Product Manager, Authentication
 - [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8498350 | Smartsheet | Product Manager II, Smart Assist (Remote Eligible) 
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5513336008 | Anthropic | Product Operations Manager, Safeguards
+- [ ] https://jobs.ashbyhq.com/decagon/617d7ddb-0732-4f1e-9c2a-b9d8d368ea31 | Decagon | Technical Product Operations Manager
+- [ ] https://helsing.ai/jobs/5083221101?gh_jid=5083221101 | Helsing | Product Manager – Integrated Mission Systems
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
+- [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
+- [ ] https://job-boards.eu.greenhouse.io/physicsx/jobs/5079181101 | PhysicsX | Domain Product Manager - Agentic 
 
 ## Fresh Scan 2026-04-23
 
