@@ -217,7 +217,6 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://jobs.ashbyhq.com/decagon/9ed6700c-aab7-4723-8309-cf35cb822aac | Decagon | Product Operations Manager
 
 - [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4530062005 | Glean | AI transformation Lead
 - [ ] https://job-boards.greenhouse.io/gitlab/jobs/8987324002 | GitLab | Senior Product Manager, Authentication
@@ -229,6 +228,8 @@ Format: `- [ ] {url} | {company} | {title}`
 - [ ] https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
 - [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
 - [ ] https://job-boards.eu.greenhouse.io/physicsx/jobs/5079181101 | PhysicsX | Domain Product Manager - Agentic 
+
+- [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8512098 | Smartsheet | Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)
 
 ## Fresh Scan 2026-04-23
 
