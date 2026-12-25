@@ -218,9 +218,6 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4530062005 | Glean | AI transformation Lead
-- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8987324002 | GitLab | Senior Product Manager, Authentication
-- [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8498350 | Smartsheet | Product Manager II, Smart Assist (Remote Eligible) 
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5513336008 | Anthropic | Product Operations Manager, Safeguards
 - [ ] https://jobs.ashbyhq.com/decagon/617d7ddb-0732-4f1e-9c2a-b9d8d368ea31 | Decagon | Technical Product Operations Manager
