@@ -219,14 +219,11 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5513336008 | Anthropic | Product Operations Manager, Safeguards
-- [ ] https://jobs.ashbyhq.com/decagon/617d7ddb-0732-4f1e-9c2a-b9d8d368ea31 | Decagon | Technical Product Operations Manager
-- [ ] https://helsing.ai/jobs/5083221101?gh_jid=5083221101 | Helsing | Product Manager – Integrated Mission Systems
-- [ ] https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
-- [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
-- [ ] https://job-boards.eu.greenhouse.io/physicsx/jobs/5079181101 | PhysicsX | Domain Product Manager - Agentic 
 
 - [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8512098 | Smartsheet | Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)
+
+- [ ] https://jobs.ashbyhq.com/photoroom/d8d11cd1-5445-4d2a-bea9-654f1eb2914b | Photoroom | Senior Product Manager, Growth Onboarding
+- [ ] https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c | Photoroom | Senior Product Manager, Self-Serve API
 
 ## Fresh Scan 2026-04-23
 
