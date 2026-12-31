@@ -220,7 +220,6 @@ Format: `- [ ] {url} | {company} | {title}`
 
 
 
-- [ ] https://job-boards.greenhouse.io/smartsheet/jobs/8512098 | Smartsheet | Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)
 
 - [ ] https://jobs.ashbyhq.com/photoroom/d8d11cd1-5445-4d2a-bea9-654f1eb2914b | Photoroom | Senior Product Manager, Growth Onboarding
 - [ ] https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c | Photoroom | Senior Product Manager, Self-Serve API
