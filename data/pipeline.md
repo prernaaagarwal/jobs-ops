@@ -224,6 +224,8 @@ Format: `- [ ] {url} | {company} | {title}`
 - [ ] https://jobs.ashbyhq.com/photoroom/d8d11cd1-5445-4d2a-bea9-654f1eb2914b | Photoroom | Senior Product Manager, Growth Onboarding
 - [ ] https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c | Photoroom | Senior Product Manager, Self-Serve API
 
+- [ ] https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740 | N26 | Senior Product Manager - Screening & Alerts Platform
+
 ## Fresh Scan 2026-04-23
 
 <!-- ── UAE / Dubai ── -->
